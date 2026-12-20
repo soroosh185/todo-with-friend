@@ -1,0 +1,6 @@
+{
+  "name": "سه‌گاه",
+  "description": "اتاق خصوصی مطالعه، برنامه‌ریزی، گفت‌وگو و رقابت دوستانه سازگار با سرور PHP و MySQL سه‌گاه",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
