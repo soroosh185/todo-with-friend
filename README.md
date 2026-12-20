@@ -15,9 +15,8 @@
 > **لینک مستقیم آخرین نسخه:**
 > پس از فعال شدن اولین بیلد، می‌توانید از آدرس زیر مستقیم فایل APK را برای دوستانتان بفرستید:
 > ```text
-> https://github.com/USERNAME/REPO/releases/latest/download/segah-android.apk
+> https://github.com/soroosh185/todo-with-friend/releases/latest/download/segah-android.apk
 > ```
-> *(به‌جای `USERNAME/REPO` نام کاربری و نام مخزن گیت‌هاب خودتان را بگذارید.)*
 
 ---
 
